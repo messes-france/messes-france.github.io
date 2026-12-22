@@ -116,9 +116,9 @@
 <url><loc>https://messes-france.github.io/villes/44-nantes/</loc></url>
 <url><loc>https://messes-france.github.io/villes/35-rennes/</loc></url>
 <url><loc>https://messes-france.github.io/villes/83-toulon/</loc></url>
+<url><loc>https://messes-france.github.io/villes/45-orleans/</loc></url>
 <url><loc>https://messes-france.github.io/villes/34-montpellier/</loc></url>
 <url><loc>https://messes-france.github.io/villes/42-saint-etienne/</loc></url>
-<url><loc>https://messes-france.github.io/villes/45-orleans/</loc></url>
 <url><loc>https://messes-france.github.io/villes/54-nancy/</loc></url>
 <url><loc>https://messes-france.github.io/villes/80-amiens/</loc></url>
 <url><loc>https://messes-france.github.io/villes/82-montauban/</loc></url>
@@ -136,10 +136,10 @@
 <url><loc>https://messes-france.github.io/villes/57-metz/</loc></url>
 <url><loc>https://messes-france.github.io/villes/06-gourdon/</loc></url>
 <url><loc>https://messes-france.github.io/villes/47-villeneuve-sur-lot/</loc></url>
+<url><loc>https://messes-france.github.io/villes/56-vannes/</loc></url>
 <url><loc>https://messes-france.github.io/villes/05-ceillac/</loc></url>
 <url><loc>https://messes-france.github.io/villes/46-cahors/</loc></url>
 <url><loc>https://messes-france.github.io/villes/81-albi/</loc></url>
-<url><loc>https://messes-france.github.io/villes/56-vannes/</loc></url>
 <url><loc>https://messes-france.github.io/villes/59-tourcoing/</loc></url>
 <url><loc>https://messes-france.github.io/villes/97-saint-denis/</loc></url>
 <url><loc>https://messes-france.github.io/villes/03-moulins/</loc></url>
@@ -152,6 +152,7 @@
 <url><loc>https://messes-france.github.io/villes/59-roubaix/</loc></url>
 <url><loc>https://messes-france.github.io/villes/13-marseille-08/</loc></url>
 <url><loc>https://messes-france.github.io/villes/13-marseille/</loc></url>
+<url><loc>https://messes-france.github.io/villes/72-le-mans/</loc></url>
 <url><loc>https://messes-france.github.io/villes/06-grasse/</loc></url>
 <url><loc>https://messes-france.github.io/villes/63-clermont-ferrand/</loc></url>
 <url><loc>https://messes-france.github.io/villes/50-cherbourg-en-cotentin/</loc></url>
@@ -160,7 +161,6 @@
 <url><loc>https://messes-france.github.io/villes/42-saint-chamond/</loc></url>
 <url><loc>https://messes-france.github.io/villes/98-monaco/</loc></url>
 <url><loc>https://messes-france.github.io/villes/48-marvejols/</loc></url>
-<url><loc>https://messes-france.github.io/villes/72-le-mans/</loc></url>
 <url><loc>https://messes-france.github.io/villes/81-gaillac/</loc></url>
 <url><loc>https://messes-france.github.io/villes/61-flers/</loc></url>
 <url><loc>https://messes-france.github.io/villes/60-compiegne/</loc></url>
@@ -180,6 +180,7 @@
 <url><loc>https://messes-france.github.io/villes/94-creteil/</loc></url>
 <url><loc>https://messes-france.github.io/villes/08-charleville-mezieres/</loc></url>
 <url><loc>https://messes-france.github.io/villes/62-calais/</loc></url>
+<url><loc>https://messes-france.github.io/villes/24-bergerac/</loc></url>
 <url><loc>https://messes-france.github.io/villes/90-belfort/</loc></url>
 <url><loc>https://messes-france.github.io/villes/60-beauvais/</loc></url>
 <url><loc>https://messes-france.github.io/villes/2A-ajaccio/</loc></url>
@@ -209,7 +210,6 @@
 <url><loc>https://messes-france.github.io/villes/28-dreux/</loc></url>
 <url><loc>https://messes-france.github.io/villes/59-cambrai/</loc></url>
 <url><loc>https://messes-france.github.io/villes/56-bubry/</loc></url>
-<url><loc>https://messes-france.github.io/villes/24-bergerac/</loc></url>
 <url><loc>https://messes-france.github.io/villes/13-arles/</loc></url>
 <url><loc>https://messes-france.github.io/villes/17-saintes/</loc></url>
 <url><loc>https://messes-france.github.io/villes/38-saint-laurent-du-pont/</loc></url>
